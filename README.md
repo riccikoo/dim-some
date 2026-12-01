@@ -1,5 +1,7 @@
 # React + TypeScript + Vite
 
+color palette https://colorhunt.co/palette/d92243f69d39e0c375fff5e5
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
